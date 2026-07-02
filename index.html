@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advocate Shikha Sanjay Singh | Legal Counsel</title>
+<meta name="description" content="Advocate Shikha Sanjay Singh - trusted legal counsel offering personal, precise and dependable representation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14213D;
+    --ink-soft:#22304F;
+    --paper:#E9ECF2;
+    --paper-deep:#DDE1EA;
+    --brass:#A9812E;
+    --brass-light:#C8A24E;
+    --oxblood:#6B1E23;
+    --text:#1D2233;
+    --text-soft:#4B5165;
+    --white:#FFFFFF;
+    --line: rgba(20,33,61,0.14);
+    --shadow: 0 18px 40px rgba(20,33,61,0.12);
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+
+  html{scroll-behavior:smooth;}
+
+  section[id]{ scroll-margin-top:90px; }
+
+  body{
+    font-family:'Source Sans 3', sans-serif;
+    color:var(--text);
+    background:var(--paper);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  h1,h2,h3,h4{
+    font-family:'Fraunces', serif;
+    color:var(--ink);
+    font-weight:600;
+    line-height:1.15;
+  }
+
+  a{color:inherit; text-decoration:none;}
+  ul{list-style:none;}
+  img{max-width:100%; display:block;}
+
+  .container{
+    width:100%;
+    max-width:1160px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+
+  .eyebrow{
+    font-family:'Source Sans 3', sans-serif;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    font-size:.78rem;
+    font-weight:600;
+    color:var(--brass);
+  }
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:var(--ink);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+
+  .nav-wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:16px 24px;
+    max-width:1160px;
+    margin:0 auto;
+  }
+
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:var(--white);
+  }
+
+  .brand-mark{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    border:1.5px solid var(--brass-light);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:.95rem;
+    color:var(--brass-light);
+    flex-shrink:0;
+  }
+
+  .brand-text{
+    display:flex;
+    flex-direction:column;
+    line-height:1.2;
+  }
+
+  .brand-text strong{
+    font-family:'Fraunces', serif;
+    font-size:1.05rem;
+    letter-spacing:.01em;
+  }
+
+  .brand-text span{
+    font-size:.7rem;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--brass-light);
+  }
+
+  nav.main-nav{
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+
+  nav.main-nav a{
+    color:rgba(255,255,255,0.85);
+    font-size:.92rem;
+    font-weight:600;
+    padding:10px 16px;
+    border-radius:4px;
+    transition:background .2s ease, color .2s ease;
+  }
+
+  nav.main-nav a:hover{
+    background:rgba(255,255,255,0.08);
+    color:var(--white);
+  }
+
+  nav.main-nav a.active{
+    color:var(--ink);
+    background:var(--brass-light);
+  }
+
+  .nav-toggle{
+    display:none;
+    flex-direction:column;
+    gap:5px;
+    background:none;
+    border:none;
+    cursor:pointer;
+    padding:8px;
+  }
+
+  .nav-toggle span{
+    width:24px;
+    height:2px;
+    background:var(--white);
+    display:block;
+    transition:.25s ease;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:
+      radial-gradient(650px 380px at 88% -10%, rgba(169,129,46,0.16), transparent 60%),
+      linear-gradient(100deg, rgba(20,33,61,0.97) 0%, rgba(20,33,61,0.93) 40%, rgba(20,33,61,0.82) 70%, rgba(20,33,61,0.72) 100%),
+      url('https://images.unsplash.com/photo-1764113697577-b5899b9a339d?fm=jpg&q=80&w=2400&auto=format&fit=crop') center 30%/cover no-repeat;
+    color:var(--white);
+    position:relative;
+    overflow:hidden;
+  }
+
+  .hero .container{
+    display:block;
+    padding-top:110px;
+    padding-bottom:110px;
+  }
+
+  .hero-copy{
+    max-width:640px;
+  }
+
+  .hero h1{
+    color:var(--white);
+    font-size:clamp(2.2rem, 4.4vw, 3.4rem);
+    margin:16px 0 20px;
+  }
+
+  .hero h1 em{
+    font-style:italic;
+    color:var(--brass-light);
+  }
+
+  .hero p.lede{
+    color:rgba(255,255,255,0.78);
+    font-size:1.08rem;
+    max-width:46ch;
+    margin-bottom:32px;
+  }
+
+  .btn-row{
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:14px 26px;
+    border-radius:4px;
+    font-weight:600;
+    font-size:.95rem;
+    border:1.5px solid transparent;
+    transition:transform .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
+  }
+
+  .btn:hover{ transform:translateY(-2px); }
+
+  .btn-primary{
+    background:var(--brass-light);
+    color:var(--ink);
+  }
+  .btn-primary:hover{ background:var(--brass); }
+
+  .btn-outline{
+    border-color:rgba(255,255,255,0.4);
+    color:var(--white);
+  }
+  .btn-outline:hover{ border-color:var(--white); background:rgba(255,255,255,0.06); }
+
+  /* ---------- SECTION GENERAL ---------- */
+  section{
+    padding:88px 0;
+  }
+
+  .section-head{
+    max-width:640px;
+    margin-bottom:48px;
+  }
+
+  .section-head h2{
+    font-size:clamp(1.7rem, 3vw, 2.3rem);
+    margin-top:10px;
+  }
+
+  .section-head p{
+    color:var(--text-soft);
+    margin-top:14px;
+    font-size:1.02rem;
+  }
+
+  /* ---------- ABOUT PREVIEW ---------- */
+  .about-preview{
+    background:var(--white);
+  }
+
+  .about-grid{
+    display:grid;
+    grid-template-columns:.9fr 1.1fr;
+    gap:56px;
+    align-items:center;
+  }
+
+  .about-card{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:36px;
+    position:relative;
+  }
+
+  .about-card::before{
+    content:"“";
+    font-family:'Fraunces', serif;
+    font-size:4rem;
+    color:var(--brass-light);
+    position:absolute;
+    top:6px;
+    left:20px;
+    line-height:1;
+  }
+
+  .about-card p{
+    font-family:'Fraunces', serif;
+    font-size:1.25rem;
+    color:var(--ink);
+    line-height:1.5;
+    padding-top:20px;
+  }
+
+  .about-card .attribution{
+    font-family:'Source Sans 3', sans-serif;
+    font-size:.85rem;
+    color:var(--text-soft);
+    margin-top:18px;
+    padding-top:0;
+  }
+
+  .about-copy h2{ margin-bottom:18px; }
+
+  .about-copy p{
+    color:var(--text-soft);
+    margin-bottom:16px;
+  }
+
+  .credential-list{
+    margin-top:24px;
+    display:grid;
+    gap:12px;
+  }
+
+  .credential-list li{
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+    color:var(--text);
+    font-weight:600;
+    font-size:.95rem;
+  }
+
+  .credential-list li .dot{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:var(--brass);
+    margin-top:7px;
+    flex-shrink:0;
+  }
+
+  /* ---------- PRACTICE AREAS ---------- */
+  .practice{
+    background:var(--paper-deep);
+  }
+
+  .practice-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:24px;
+  }
+
+  .practice-card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:32px 28px;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+
+  .practice-card:hover{
+    transform:translateY(-4px);
+    box-shadow:var(--shadow);
+  }
+
+  .practice-card .num{
+    font-family:'Fraunces', serif;
+    color:var(--brass);
+    font-size:.85rem;
+    letter-spacing:.08em;
+  }
+
+  .practice-card h3{
+    font-size:1.15rem;
+    margin:14px 0 10px;
+  }
+
+  .practice-card p{
+    color:var(--text-soft);
+    font-size:.94rem;
+  }
+
+  /* ---------- STATS BAND ---------- */
+  .stats{
+    background:var(--ink);
+    color:var(--white);
+    padding:56px 0;
+  }
+
+  .stats .container{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:24px;
+    text-align:center;
+  }
+
+  .stats .stat h3{
+    color:var(--brass-light);
+    font-size:2.1rem;
+  }
+
+  .stats .stat span{
+    display:block;
+    margin-top:6px;
+    font-size:.82rem;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,0.72);
+  }
+
+  /* ---------- CONTACT ---------- */
+  .contact{
+    background:var(--white);
+  }
+
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+  }
+
+  .contact-card{
+    background:var(--ink);
+    color:var(--white);
+    border-radius:8px;
+    padding:40px;
+  }
+
+  .contact-card h3{
+    color:var(--white);
+    margin-bottom:20px;
+  }
+
+  .contact-line{
+    display:flex;
+    gap:14px;
+    align-items:center;
+    margin-bottom:18px;
+    font-size:.98rem;
+  }
+
+  .contact-line .ic{
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    border:1px solid rgba(200,162,78,0.6);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--brass-light);
+    flex-shrink:0;
+    font-size:1rem;
+  }
+
+  .contact-line a{
+    color:var(--white);
+    font-weight:600;
+  }
+  .contact-line a:hover{ color:var(--brass-light); }
+
+  .contact-note{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+
+  .contact-note h3{ margin-bottom:14px; }
+  .contact-note p{ color:var(--text-soft); margin-bottom:22px; }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background:var(--ink);
+    color:rgba(255,255,255,0.75);
+    padding-top:40px;
+  }
+
+  .footer-nav{
+    border-bottom:1px solid rgba(255,255,255,0.12);
+    padding-bottom:32px;
+    margin-bottom:32px;
+  }
+
+  .footer-nav .container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:14px;
+  }
+
+  .footer-nav a{
+    padding:11px 24px;
+    border:1.5px solid rgba(255,255,255,0.25);
+    border-radius:30px;
+    font-weight:600;
+    font-size:.9rem;
+    color:var(--white);
+    transition:background .2s ease, border-color .2s ease;
+  }
+
+  .footer-nav a:hover{
+    background:var(--brass-light);
+    border-color:var(--brass-light);
+    color:var(--ink);
+  }
+
+  .footer-bottom{
+    padding-bottom:32px;
+  }
+
+  .footer-bottom .container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    gap:20px;
+    align-items:center;
+  }
+
+  .footer-brand{
+    font-family:'Fraunces', serif;
+    color:var(--white);
+    font-size:1.05rem;
+  }
+
+  .footer-contact{
+    display:flex;
+    gap:24px;
+    flex-wrap:wrap;
+    font-size:.9rem;
+  }
+
+  .footer-contact a{ color:rgba(255,255,255,0.75); }
+  .footer-contact a:hover{ color:var(--brass-light); }
+
+  .footer-copy{
+    font-size:.8rem;
+    color:rgba(255,255,255,0.45);
+    text-align:center;
+    padding:18px 0;
+    border-top:1px solid rgba(255,255,255,0.08);
+  }
+
+  /* ---------- WHATSAPP FLOATING BUTTON ---------- */
+  .whatsapp-float{
+    position:fixed;
+    right:24px;
+    bottom:24px;
+    z-index:200;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#25D366;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 10px 26px rgba(37,211,102,0.45);
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+
+  .whatsapp-float:hover{
+    transform:translateY(-3px) scale(1.05);
+    box-shadow:0 14px 30px rgba(37,211,102,0.55);
+  }
+
+  .whatsapp-float svg{
+    width:30px;
+    height:30px;
+    fill:var(--white);
+  }
+
+  @media (max-width: 480px){
+    .whatsapp-float{
+      right:16px;
+      bottom:16px;
+      width:54px;
+      height:54px;
+    }
+    .whatsapp-float svg{
+      width:26px;
+      height:26px;
+    }
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 900px){
+    .hero .container{
+      padding-top:56px;
+      padding-bottom:56px;
+    }
+    .about-grid{ grid-template-columns:1fr; }
+    .practice-grid{ grid-template-columns:1fr 1fr; }
+    .stats .container{ grid-template-columns:1fr 1fr; }
+    .contact-grid{ grid-template-columns:1fr; }
+  }
+
+  @media (max-width: 720px){
+    nav.main-nav{
+      position:fixed;
+      top:73px;
+      right:0;
+      left:0;
+      background:var(--ink);
+      flex-direction:column;
+      align-items:stretch;
+      padding:10px 24px 20px;
+      gap:4px;
+      transform:translateY(-130%);
+      opacity:0;
+      transition:transform .25s ease, opacity .25s ease;
+      border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+    nav.main-nav.open{
+      transform:translateY(0);
+      opacity:1;
+    }
+    nav.main-nav a{
+      padding:14px 10px;
+      border-bottom:1px solid rgba(255,255,255,0.06);
+      border-radius:0;
+    }
+    .nav-toggle{ display:flex; }
+    section{ padding:60px 0; }
+    .practice-grid{ grid-template-columns:1fr; }
+    .stats .container{ grid-template-columns:1fr 1fr; gap:32px 16px; }
+    .footer-bottom .container{ flex-direction:column; text-align:center; }
+  }
+
+  @media (max-width: 480px){
+    .brand-text strong{ font-size:.95rem; }
+    .hero h1{ font-size:2rem; }
+    .btn{ width:100%; justify-content:center; }
+    .btn-row{ flex-direction:column; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">SS</span>
+      <span class="brand-text">
+        <strong>Shikha Sanjay Singh</strong>
+        <span>Advocate &amp; Legal Counsel</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Legal Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-copy">
+      <p class="eyebrow">Advocate · Legal Counsel</p>
+      <h1>Clear counsel. <em>Steady</em> advocacy.<br>Trusted results.</h1>
+      <p class="lede">Shikha Sanjay Singh represents individuals and businesses with precise, dependable legal guidance — from first consultation to final resolution.</p>
+      <div class="btn-row">
+        <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+        <a href="#about" class="btn btn-outline">Learn About Shikha</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about-preview" id="about">
+  <div class="container about-grid">
+    <div class="about-card">
+      <p>Every client deserves counsel that is honest about the odds and relentless in the pursuit of the right outcome.</p>
+      <p class="attribution">— Shikha Sanjay Singh</p>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow">Who I Am</p>
+      <h2>A dedicated advocate in your corner</h2>
+      <p>Shikha Sanjay Singh brings a practical, client-first approach to the practice of law — combining careful preparation with clear, jargon-free communication at every stage of a case.</p>
+      <p>Clients come first, deadlines are respected, and every matter is handled with the diligence it deserves.</p>
+      <ul class="credential-list">
+        <li><span class="dot"></span> Personalised case strategy and honest guidance</li>
+        <li><span class="dot"></span> Transparent communication throughout your matter</li>
+        <li><span class="dot"></span> Responsive support — calls and queries answered promptly</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="practice" id="services">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Practice Areas</p>
+      <h2>Legal support across key matters</h2>
+      <p>A focused practice built around the matters that affect people and businesses most.</p>
+    </div>
+    <div class="practice-grid">
+      <div class="practice-card">
+        <p class="num">01</p>
+        <h3>Civil &amp; Contract Disputes</h3>
+        <p>Guidance and representation through negotiations, drafting, and litigation.</p>
+      </div>
+      <div class="practice-card">
+        <p class="num">02</p>
+        <h3>Family &amp; Personal Matters</h3>
+        <p>Sensitive, discreet handling of family and personal legal matters.</p>
+      </div>
+      <div class="practice-card">
+        <p class="num">03</p>
+        <h3>Property &amp; Documentation</h3>
+        <p>Due diligence, drafting, and review of property and legal documentation.</p>
+      </div>
+      <div class="practice-card">
+        <p class="num">04</p>
+        <h3>Corporate Advisory</h3>
+        <p>Practical legal advisory for small businesses and growing enterprises.</p>
+      </div>
+      <div class="practice-card">
+        <p class="num">05</p>
+        <h3>Consumer Rights</h3>
+        <p>Representation for consumer grievances and complaint resolution.</p>
+      </div>
+      <div class="practice-card">
+        <p class="num">06</p>
+        <h3>General Consultation</h3>
+        <p>One-on-one consultations to understand your matter and next steps.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="container">
+    <div class="stat">
+      <h3>100%</h3>
+      <span>Client-first approach</span>
+    </div>
+    <div class="stat">
+      <h3>24/7</h3>
+      <span>Query response window</span>
+    </div>
+    <div class="stat">
+      <h3>1:1</h3>
+      <span>Personal consultations</span>
+    </div>
+    <div class="stat">
+      <h3>360°</h3>
+      <span>End-to-end case support</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-card">
+      <h3>Get in Touch</h3>
+      <div class="contact-line">
+        <span class="ic">☎</span>
+        <a href="tel:+919137594297">+91 91375 94297</a>
+      </div>
+      <div class="contact-line">
+        <span class="ic">✉</span>
+        <a href="mailto:singh.shikha3011@gmail.com">singh.shikha3011@gmail.com</a>
+      </div>
+      <div class="contact-line">
+        <span class="ic">◷</span>
+        <span>Available on request, all days</span>
+      </div>
+      <div class="contact-line">
+        <span class="ic">
+          <svg width="18" height="18" viewBox="0 0 32 32" fill="currentColor"><path d="M16 0C7.164 0 0 7.163 0 16c0 2.822.741 5.556 2.148 7.966L0 32l8.24-2.113A15.93 15.93 0 0 0 16 32c8.836 0 16-7.163 16-16S24.836 0 16 0zm0 29.2c-2.472 0-4.887-.664-6.996-1.92l-.502-.298-4.891 1.254 1.31-4.771-.327-.49A13.16 13.16 0 0 1 2.8 16C2.8 8.71 8.71 2.8 16 2.8S29.2 8.71 29.2 16 23.29 29.2 16 29.2zm7.24-9.86c-.396-.198-2.345-1.157-2.709-1.289-.363-.132-.628-.198-.892.198-.264.396-1.023 1.289-1.254 1.553-.231.264-.462.297-.858.099-.396-.198-1.671-.616-3.183-1.965-1.177-1.05-1.972-2.348-2.203-2.744-.231-.396-.025-.61.173-.807.178-.177.396-.462.594-.693.198-.231.264-.396.396-.66.132-.264.066-.495-.033-.693-.099-.198-.892-2.15-1.223-2.945-.322-.774-.65-.669-.892-.681l-.759-.013a1.46 1.46 0 0 0-1.058.495c-.363.396-1.386 1.355-1.386 3.305s1.419 3.833 1.617 4.098c.198.264 2.792 4.263 6.767 5.978.945.408 1.682.652 2.256.834.948.302 1.81.259 2.492.157.76-.114 2.345-.959 2.676-1.884.33-.925.33-1.718.231-1.884-.099-.165-.363-.264-.759-.462z"/></svg>
+        </span>
+        <a href="https://wa.me/919137594297" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="contact-note">
+      <p class="eyebrow">Next Step</p>
+      <h3>Ready to discuss your matter?</h3>
+      <p>Reach out directly by phone, email, or WhatsApp for a prompt callback.</p>
+      <a href="https://wa.me/919137594297" target="_blank" rel="noopener" class="btn btn-primary" style="width:fit-content;">Message on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-nav">
+    <div class="container">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Legal Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="footer-brand">Shikha Sanjay Singh, Advocate</div>
+      <div class="footer-contact">
+        <a href="tel:+919137594297">+91 91375 94297</a>
+        <a href="mailto:singh.shikha3011@gmail.com">singh.shikha3011@gmail.com</a>
+        <a href="https://wa.me/919137594297" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-copy">
+    © <span id="year"></span> Shikha Sanjay Singh, Advocate. All rights reserved.
+  </div>
+</footer>
+
+<a href="https://wa.me/919137594297" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 0C7.164 0 0 7.163 0 16c0 2.822.741 5.556 2.148 7.966L0 32l8.24-2.113A15.93 15.93 0 0 0 16 32c8.836 0 16-7.163 16-16S24.836 0 16 0zm0 29.2c-2.472 0-4.887-.664-6.996-1.92l-.502-.298-4.891 1.254 1.31-4.771-.327-.49A13.16 13.16 0 0 1 2.8 16C2.8 8.71 8.71 2.8 16 2.8S29.2 8.71 29.2 16 23.29 29.2 16 29.2zm7.24-9.86c-.396-.198-2.345-1.157-2.709-1.289-.363-.132-.628-.198-.892.198-.264.396-1.023 1.289-1.254 1.553-.231.264-.462.297-.858.099-.396-.198-1.671-.616-3.183-1.965-1.177-1.05-1.972-2.348-2.203-2.744-.231-.396-.025-.61.173-.807.178-.177.396-.462.594-.693.198-.231.264-.396.396-.66.132-.264.066-.495-.033-.693-.099-.198-.892-2.15-1.223-2.945-.322-.774-.65-.669-.892-.681l-.759-.013a1.46 1.46 0 0 0-1.058.495c-.363.396-1.386 1.355-1.386 3.305s1.419 3.833 1.617 4.098c.198.264 2.792 4.263 6.767 5.978.945.408 1.682.652 2.256.834.948.302 1.81.259 2.492.157.76-.114 2.345-.959 2.676-1.884.33-.925.33-1.718.231-1.884-.099-.165-.363-.264-.759-.462z"/></svg>
+</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const navToggle = document.getElementById('navToggle');
+  const mainNav = document.getElementById('mainNav');
+
+  navToggle.addEventListener('click', () => {
+    const isOpen = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+
+  document.querySelectorAll('.main-nav a').forEach(link => {
+    link.addEventListener('click', () => {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', false);
+    });
+  });
+</script>
+
+</body>
+</html>
