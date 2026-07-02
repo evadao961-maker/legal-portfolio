@@ -268,42 +268,34 @@
     display:grid;
     grid-template-columns:.9fr 1.1fr;
     gap:56px;
-    align-items:center;
+    align-items:stretch;
   }
 
-  .about-card{
-    background:var(--paper);
+  .about-photo{
+    border-radius:8px;
+    overflow:hidden;
     border:1px solid var(--line);
-    border-radius:6px;
-    padding:36px;
+    box-shadow:var(--shadow);
     position:relative;
+    height:100%;
+    min-height:420px;
   }
 
-  .about-card::before{
-    content:"“";
-    font-family:'Fraunces', serif;
-    font-size:4rem;
-    color:var(--brass-light);
+  .about-photo::after{
+    content:"";
     position:absolute;
-    top:6px;
-    left:20px;
-    line-height:1;
+    inset:10px;
+    border:1px solid rgba(200,162,78,0.55);
+    border-radius:4px;
+    pointer-events:none;
   }
 
-  .about-card p{
-    font-family:'Fraunces', serif;
-    font-size:1.25rem;
-    color:var(--ink);
-    line-height:1.5;
-    padding-top:20px;
-  }
-
-  .about-card .attribution{
-    font-family:'Source Sans 3', sans-serif;
-    font-size:.85rem;
-    color:var(--text-soft);
-    margin-top:18px;
-    padding-top:0;
+  .about-photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:top center;
+    display:block;
   }
 
   .about-copy h2{ margin-bottom:18px; }
@@ -589,6 +581,7 @@
       padding-bottom:56px;
     }
     .about-grid{ grid-template-columns:1fr; }
+    .about-photo{ height:320px; min-height:0; }
     .practice-grid{ grid-template-columns:1fr 1fr; }
     .stats .container{ grid-template-columns:1fr 1fr; }
     .contact-grid{ grid-template-columns:1fr; }
@@ -675,9 +668,8 @@
 
 <section class="about-preview" id="about">
   <div class="container about-grid">
-    <div class="about-card">
-      <p>Every client deserves counsel that is honest about the odds and relentless in the pursuit of the right outcome.</p>
-      <p class="attribution">— Shikha Sanjay Singh</p>
+    <div class="about-photo">
+      <img src="https://github.com/evadao961-maker/legal-portfolio/blob/main/assets/shikha.jpeg?raw=true" alt="Advocate Shikha Sanjay Singh">
     </div>
     <div class="about-copy">
       <p class="eyebrow">Who I Am</p>
